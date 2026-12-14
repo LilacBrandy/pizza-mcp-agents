@@ -16,9 +16,9 @@
     "lit": "^3.3.0"
   },
   "devDependencies": {
-    "@azure/static-web-apps-cli": "^2.0.6",
+    "@azure/static-web-apps-cli": "^2.1.0",
     "concurrently": "^9.1.2",
     "typescript": "~5.8.3",
-    "vite": "^6.3.5"
+    "vite": "^6.4.5"
   }
 }
